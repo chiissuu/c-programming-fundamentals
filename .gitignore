@@ -1,0 +1,14 @@
+# Ejecutables y objetos de compilación
+*.exe
+*.o
+*.out
+a.out
+*.stackdump
+
+# Salidas generadas por los programas del Evaluable 3
+ipr2/evaluable-3/*_salida.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
