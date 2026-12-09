@@ -1,5 +1,7 @@
 # Fundamentos de programación en C
 
+[![CI](https://github.com/chiissuu/c-programming-fundamentals/actions/workflows/ci.yml/badge.svg)](https://github.com/chiissuu/c-programming-fundamentals/actions/workflows/ci.yml) [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+
 Prácticas y ejercicios evaluables de **Introducción a la Programación I y II** de 1º de Ingeniería del Software en la U-TAD (curso 2024-2025). Van desde lo básico (variables, condicionales, bucles) hasta memoria dinámica, estructuras de datos y lectura y escritura de ficheros.
 
 Todos los programas se escribieron y compilaron con **gcc en Cygwin**.
@@ -102,6 +104,10 @@ Cada archivo es un programa independiente:
 gcc -Wall -std=gnu11 ruta/al/programa.c -o programa
 ./programa
 ```
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
 
 ## Autor
 

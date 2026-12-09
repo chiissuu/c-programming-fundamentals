@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compilar todos los programas
+        run: |
+          gcc --version
+          mkdir -p build
+          fallos=0
+          for f in $(find ipr1 ipr2 -name '*.c' | sort); do
+            if gcc -Wall -std=gnu11 "$f" -o build/programa -lm; then
+              echo "OK    $f"
+            else
+              echo "ERROR $f"; fallos=$((fallos + 1))
+            fi
+          done
+          echo "Programas con errores: $fallos"
+          test "$fallos" -eq 0
